@@ -1,0 +1,47 @@
+{
+  "name": "miniha",
+  "productName": "MiniHA",
+  "version": "0.1.0",
+  "description": "Borderless, phone-sized desktop window for your Home Assistant dashboard",
+  "main": "src/main.js",
+  "license": "MIT",
+  "author": "AlexZ1402",
+  "homepage": "https://github.com/AlexZ1402/miniHA",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AlexZ1402/miniHA.git"
+  },
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --linux AppImage --publish never"
+  },
+  "build": {
+    "appId": "io.github.alexz1402.miniha",
+    "productName": "MiniHA",
+    "artifactName": "MiniHA-${version}-x86_64.AppImage",
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "linux": {
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "category": "Utility",
+      "icon": "build/icon.png",
+      "executableName": "miniha",
+      "synopsis": "Phone-sized borderless window for Home Assistant",
+      "syncDesktopName": true
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  },
+  "desktopName": "miniha.desktop"
+}
