@@ -13,7 +13,8 @@
   },
   "scripts": {
     "start": "electron .",
-    "dist": "electron-builder --linux AppImage --publish never"
+    "dist": "electron-builder --linux AppImage --publish never",
+    "dist:win": "electron-builder --win portable --x64 --publish never"
   },
   "build": {
     "appId": "io.github.alexz1402.miniha",
@@ -37,6 +38,20 @@
       "executableName": "miniha",
       "synopsis": "Phone-sized borderless window for Home Assistant",
       "syncDesktopName": true
+    },
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.png"
+    },
+    "portable": {
+      "artifactName": "MiniHA-1.3a-win-x64_test.exe"
     }
   },
   "devDependencies": {

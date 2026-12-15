@@ -24,12 +24,18 @@ MiniHA ist **nur eine Hilfe zur Ansicht** und **kein Ersatz für die offizielle 
 Unter [**Releases**](../../releases/latest):
 - `MiniHA-1.3a-x86_64.AppImage`: zum direkten Starten
 - `miniHA-1.3a-source.tar.gz`: der Quellcode
+- `MiniHA-1.3a-win-x64_test.exe`: Windows-Testversion (siehe unten)
 
 ```sh
 chmod +x MiniHA-1.3a-x86_64.AppImage
 ./MiniHA-1.3a-x86_64.AppImage
 ```
 Beim ersten Start fragt MiniHA nach der Adresse deines Home Assistant, z. B. `http://homeassistant.local:8123` oder `http://192.168.1.10:8123`.
+
+### Windows (x64) – Testversion
+`MiniHA-1.3a-win-x64_test.exe` ist eine portable Einzeldatei ohne Installation für Windows 10 und 11. Beim Start entpackt sie sich kurz in einen temporären Ordner.
+Einstellungen liegen in `%APPDATA%\MiniHA\config.json`. „Immer im Vordergrund“ funktioniert unter Windows direkt.
+**Noch nicht auf echtem Windows getestet** (nur unter Wine), daher der Zusatz `_test`. Windows SmartScreen kann beim ersten Start warnen, weil die Datei nicht signiert ist.
 
 ## Bedienung
 | Aktion | So geht's |
@@ -54,6 +60,7 @@ Benötigt Node.js 20 oder neuer.
 npm install
 npm start          # Entwicklungsmodus
 npm run dist       # AppImage -> dist/
+npm run dist:win   # Windows-EXE (portable) -> dist/
 ```
 
 ## Lizenz
