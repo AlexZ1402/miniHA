@@ -24,6 +24,7 @@ const ON_WAYLAND = process.platform === 'linux' && !FORCE_X11 &&
   (process.env.XDG_SESSION_TYPE === 'wayland' || !!process.env.WAYLAND_DISPLAY);
 const ON_KDE = /kde/i.test(process.env.XDG_CURRENT_DESKTOP || '');
 app.setName('MiniHA');
+const DISPLAY_VERSION = require('../package.json').displayVersion || app.getVersion();
 
 /* ---------- layout (logical px, must match shell.html) ---------- */
 const RATIO = 9 / 19.5;      // smartphone proportions (width / height)
@@ -104,7 +105,7 @@ function openSettings(firstRun = false) {
 }
 
 const publicCfg = () => ({ url: cfg.url, startPath: cfg.startPath, alwaysOnTop: cfg.alwaysOnTop,
-  zoom: cfg.zoom, allowSelfSigned: cfg.allowSelfSigned, version: app.getVersion() });
+  zoom: cfg.zoom, allowSelfSigned: cfg.allowSelfSigned, version: DISPLAY_VERSION });
 
 /* Wayland clients may not raise themselves; on KDE ask KWin via a one-shot script. */
 function kwinKeepAbove(on, tries = ['qdbus6', 'qdbus']) {

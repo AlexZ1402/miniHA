@@ -3,7 +3,7 @@
 **Hilfsprogramm, um dein Home-Assistant-Dashboard am Linux-Desktop so zu sehen, wie es auf einem Smartphone aussieht.**
 *A small helper that shows your Home Assistant dashboard on the Linux desktop the way it looks on a smartphone.*
 
-Version: **0.1.0** · Lizenz: **MIT** (komplett Open Source)
+Version: **1.3a** · Lizenz: **MIT** (komplett Open Source)
 
 ## Wozu?
 Wer Dashboards in Home Assistant baut, will wissen, wie sie auf dem Handy wirken. MiniHA öffnet dein Dashboard dafür in einem rahmenlosen Fenster mit Smartphone-Proportionen direkt neben dem Editor im Browser. Änderungen siehst du nach einem Neuladen sofort in der Handy-Ansicht, ganz ohne Handy in der Hand.
@@ -22,12 +22,12 @@ MiniHA ist **nur eine Hilfe zur Ansicht** und **kein Ersatz für die offizielle 
 
 ## Download
 Unter [**Releases**](../../releases/latest):
-- `MiniHA-0.1.0-x86_64.AppImage`: zum direkten Starten
-- `miniHA-0.1.0-source.tar.gz`: der Quellcode
+- `MiniHA-1.3a-x86_64.AppImage`: zum direkten Starten
+- `miniHA-1.3a-source.tar.gz`: der Quellcode
 
 ```sh
-chmod +x MiniHA-0.1.0-x86_64.AppImage
-./MiniHA-0.1.0-x86_64.AppImage
+chmod +x MiniHA-1.3a-x86_64.AppImage
+./MiniHA-1.3a-x86_64.AppImage
 ```
 Beim ersten Start fragt MiniHA nach der Adresse deines Home Assistant, z. B. `http://homeassistant.local:8123` oder `http://192.168.1.10:8123`.
 

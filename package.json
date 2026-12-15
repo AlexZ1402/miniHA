@@ -1,7 +1,7 @@
 {
   "name": "miniha",
   "productName": "MiniHA",
-  "version": "0.1.0",
+  "version": "1.3.0-a",
   "description": "Helper to preview your Home Assistant dashboard in smartphone format on the Linux desktop",
   "main": "src/main.js",
   "license": "MIT",
@@ -18,7 +18,7 @@
   "build": {
     "appId": "io.github.alexz1402.miniha",
     "productName": "MiniHA",
-    "artifactName": "MiniHA-${version}-x86_64.AppImage",
+    "artifactName": "MiniHA-1.3a-x86_64.AppImage",
     "files": [
       "src/**/*",
       "package.json"
@@ -43,5 +43,6 @@
     "electron": "^45.7.0",
     "electron-builder": "^26.18.0"
   },
-  "desktopName": "miniha.desktop"
+  "desktopName": "miniha.desktop",
+  "displayVersion": "1.3a"
 }
