@@ -2,7 +2,7 @@
   "name": "miniha",
   "productName": "MiniHA",
   "version": "0.1.0",
-  "description": "Borderless, phone-sized desktop window for your Home Assistant dashboard",
+  "description": "Helper to preview your Home Assistant dashboard in smartphone format on the Linux desktop",
   "main": "src/main.js",
   "license": "MIT",
   "author": "AlexZ1402",

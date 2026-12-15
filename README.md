@@ -1,9 +1,14 @@
 # MiniHA
 
-**Dein Home-Assistant-Dashboard als rahmenloses Fenster im Smartphone-Format, als ein einzelnes AppImage für Linux.**
-*Your Home Assistant dashboard in a borderless, phone-sized desktop window, shipped as a single Linux AppImage.*
+**Hilfsprogramm, um dein Home-Assistant-Dashboard am Linux-Desktop so zu sehen, wie es auf einem Smartphone aussieht.**
+*A small helper that shows your Home Assistant dashboard on the Linux desktop the way it looks on a smartphone.*
 
 Version: **0.1.0** · Lizenz: **MIT** (komplett Open Source)
+
+## Wozu?
+Wer Dashboards in Home Assistant baut, will wissen, wie sie auf dem Handy wirken. MiniHA öffnet dein Dashboard dafür in einem rahmenlosen Fenster mit Smartphone-Proportionen direkt neben dem Editor im Browser. Änderungen siehst du nach einem Neuladen sofort in der Handy-Ansicht, ganz ohne Handy in der Hand.
+
+MiniHA ist **nur eine Hilfe zur Ansicht** und **kein Ersatz für die offizielle Home-Assistant-App**: keine Benachrichtigungen, keine Sensoren vom Gerät, kein Standort. Es zeigt dieselbe Weboberfläche, die du auch im Browser hast, nur im Handy-Format.
 
 > MiniHA ist ein unabhängiges Community-Projekt und steht in keiner Verbindung zu Home Assistant oder Nabu Casa.
 
